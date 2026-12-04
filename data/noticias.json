@@ -1,7 +1,19 @@
 {
-  "actualizado": "2026-12-03T18:41:45.850Z",
+  "actualizado": "2026-12-04T09:53:43.488Z",
   "fuente": "Robot Sin Gato por Liebre (Google Noticias)",
   "noticias": [
+    {
+      "title": "El problema no es no tener títulos, es falsificarlos",
+      "source": "La Silla Vacía",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdjJHb05mSUVuUmtvSmJyRU9OcHpuREFNajRNWTBsaHk1VE9yUEpQMW5Uam5laXpycllJb2Z4S0hWMXNxWFdHSmxuZzhiZHRtSHA3SVFpMGFRbndrUG9tWjRGYlNyWVM0X0d6QnlNQS1IY0tpaUNWZmV3ZEFJTElUdFYyRWlnbFZxN2UtbUFwYmZKVnpCakFIZUNZd08tTVdiY1V0b1h3RmlNY2Y5?oc=5",
+      "date": "2026-12-03T17:05:18.000Z"
+    },
+    {
+      "title": "Escándalo por títulos académicos en Colombia",
+      "source": "Diario del Cauca",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNXy1BZ05odFRpTGdjYjdhc0RQbEFUSlJxUzNUWk1CMlhFTUdxVTJndEJFTnA4Z05WWmR3Sy02bzlWYmVmWEpNdmhJZzMtem1FUFVUYXF3aGF2dlhlSUtSTnUyVldUR1JDaTh5S0xNT1U5dDRTV1JWdHBVS3FuVjBoZDh0YUhiSFFqZnJv?oc=5",
+      "date": "2026-12-03T13:01:16.000Z"
+    },
     {
       "title": "“Prefieren la palanca”: Jennifer Pedraza arremete contra políticos por sus títulos falsos",
       "source": "hoy diario del magdalena",
@@ -109,6 +121,12 @@
       "source": "revistametro.co",
       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQVVqWEE4RGhSZnhtb0NtV1hwT2ZGTTlKN2tHS2hwMnlFMGhQM3p2b2pQWjRNRTBuSjQ0TUVEbl91M1h0VkpCRUYyYnRlWFJ0TnV2NzlnajBSN2p5U1hzZUF6MkYtTUJsd0FvcXpSSjJfOG50aDhfWEpiQ29od3ZUZlBzblU4N2hGSHZBMHVBLThqVXZ4N0xfWFhXYXFPYTk0UjJHaVlOc2hDWXpwSGFHcXJXa3BkNFJUN2FYcDNkbjNZSThfTjlyS0xwMFFFdDdjNHV6dEhVMUlEYzExdW5iNDN2RXFGaGJhLWVF?oc=5",
       "date": "2026-12-01T14:54:16.000Z"
+    },
+    {
+      "title": "¿Abogado antes que bachiller? Certificados generan dudas sobre los títulos del diputado Mario Fernández",
+      "source": "ELHERALDO.CO",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUE40Z21yNlNMcHVaaVBpOU9pUlAyOTNHVXQ4Q3pqTC15cWszNGV4aGlGd1ZCOWN1c2dMZU5NUFpseDQta0VRWXhtUGtieDZ3dmhlUjZCQ1VzYVhHYW9paV9uZ0l1R0pZeVBNNXVTVnJyS1FFMTNXR1hmREpGbzdPRFUyaXpMM1B3a2cyZS1LbE00U2dpRjByMUZHWGh0di1HaU9UbUlZTzE4bjRqdTNsQ1VCak9fZjJTaXpOOWxHaldkV2JuX053TTlKaC0wWmpVa1lvLTI3ODYtTEVRS1dwWQ?oc=5",
+      "date": "2026-12-01T13:30:20.000Z"
     },
     {
       "title": "Los escándalos por la falsificación de títulos rompen con el principio de buena fe en el sector educativo en Colombia",
@@ -1183,24 +1201,6 @@
       "source": "Estrella Digital Colombia",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMVJOeU55bU1haHV6Q0FwQjZGVkRkODVvdlU0ZlFzclhhb1NtWTFzMU1mcnFfMl8yWmlGWll5R1dHWEItVERES0ktSGhZcXJwekpuSmU4VWVjZDdIUFNuNGU4VjNMUlBsZlV3dG9PYS1DNHlaWFdfRGhVbldSeGthT1dR?oc=5",
       "date": "2026-11-20T12:49:09.000Z"
-    },
-    {
-      "title": "¡Señora congresista, hágase bachiller! La cadena de falsedades de la representante Verónica Estrada",
-      "source": "El Armadillo",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRkNNMkNmQ2EzY1RFNnNlV2xrTVZTRV8yajJfbmJzMXZ3aElwQnJ4dl9aT2l1WWRka2pHRF85MHo5Tk1qc09GUS0yaVNoYzZHVV9mS2JSOHBKejhpNGxtdmhQVnFFcndWUlhvb3l1eWdXaDRndjFsV1NjWDROUTV6QmpVb2g1dkYyZGF5cTNibTNBeV9oeFo3ZURKdGo5bHJKWkFoZ3BYZTFWTXNqalZIUGRWeHNORk1sLWZNa1dIRlJFTEJPandhSVRB?oc=5",
-      "date": "2026-11-20T12:13:53.000Z"
-    },
-    {
-      "title": "El Pacto Histórico le pidió la renuncia a Luz Verónica Estrada por presentar títulos y tarjeta profesional falsos: “Ante la gravedad de los hechos denunciados”",
-      "source": "Infobae",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNYjlZYkswRy1XeDZsX1VRdnZVVi1jamVnUm9ObXlLN3BxM0JJWG16LXpWNDZ1VEd3dHdkWlRtRHQxYWU0N1J1Uk5VN3M0ZF85aUxGT1paYk0yaERreGYxVWVaSTE3ZFpBVHhKaU0welo0T3czb1BMWHFWT2FTdHQwb2w4UENZb29wbWF1UW1tdGtqSmliRGNIVm9qTGdhS0ZJczlmTG9wOXRYNVhPQ2FzY2lNaTRiUkJDMk9BMjBZTllwbURMdXFwNkZRUlhPeVRxZVpqLXd0d1F3Y2JfZ1VuQW9QSVVJUGh5amcyRHVvNlp2b3pBaGgwTEVsN2czT0gzOXo00gGeAkFVX3lxTE1nQ3MzMEk0YjJQT21xcWlJbHA3UmJfSEQ2TDFLcG5fbWllUW9fVGVnTkxaTmgtc1J2b1UybWpFdW5IQy15el9zdTEtWXg1YTl4amVWTXpuRFh6S3Z1eFhuZDllUnhhX1A0cHFGUjBMTGZHdmdsT2dZaE4yNVhST0ZuY0RrUTYtazM0dEl4RmRKVzU3ZWpJd1YxS3hZVWdGNVRrUko0Zmc2MWR2V1N1Z0w5MlliblIxQkZyLTVPM1JoZzF1bGYwcVYtZFJXOENZLUtMNTIwOTBLeVBwZ1FEX3k0QW94SEgtakx3WHpMaGxDRGxSaWtvRE5URGxPTDl4VDN0blhzUE1wNEgxV21qaTFMbGZNZDF3YVhaeDdhenc?oc=5",
-      "date": "2026-11-20T12:06:00.000Z"
-    },
-    {
-      "title": "Pacto Histórico solicita la renuncia de Luz Verónica Estrada por títulos falsos",
-      "source": "Noticias RCN",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUTEwcU5WbFFudWxWVGJLU0xxUDEyb3h3Y2lFS1IxakhjX1NUelNwYzJ0R2NsandxUzIxaTVRaXNnSi15cWVoU2s2MG9zVy1CZ1poRDA1R0IwazFaZzIxWG1Wb1ZPbFpadnZRckVDM291dWpxdXU0VnJjV2daUWg5TjR6Ny10aXJvYlVwWjRfd3JUSjQyc0RzYV9jVWE3N3JsVTBtaHM5ODNLXzlOMEg00gGvAUFVX3lxTFBwNDZ0MWQtV3phSEFsT1JOY2NaZS1TTU9EN1A3VHRkUkJxTlNreXY1ZU1DalRmNm43TXo4ek85SkxSbk1OcXdIbVBDNTJPaWJoYWhvQ0c3c1pmZlVNOWVwSHdJNU9BNHF2S0kxTXRpcEZiN1ZYOUVKUE5rb0l6Q2tvdnVIMVBrcGF4X0Jjb2pfeVlXWDRhbjhLNERFZnpPUWtCcWtWdjNCQWNrWGx4aVU?oc=5",
-      "date": "2026-11-20T12:03:52.000Z"
     }
   ]
 }
